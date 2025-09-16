@@ -1,0 +1,186 @@
+/* Basic styles for the body */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f6fa;
+    color: #222;
+}
+
+/* Header styles */
+header {
+    background-color: #2d3e50;
+    color: #fff;
+    padding: 24px 0;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* Navigation bar styles */
+nav {
+  background-color: #1a2533;
+  display: flex;
+  padding: 12px 0;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  position: sticky;  /* ให้ navbar เป็น sticky */
+  top: 0;            /* ชนขอบบนแล้วค้าง */
+  z-index: 1000;     /* กันไม่ให้โดน element อื่นบัง */
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    transition: color 0.2s;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: #4fc3f7;
+}
+
+section {
+    background-color: #ede7f6;
+    padding: 40px 20px;
+    border-top: 2px solid #d1c4e9;
+    text-align: left;
+    max-width: 80vw;
+    margin: 2.5vh auto;
+    border-radius: 8px;
+    box-sizing: border-box;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+    scroll-margin-top: 80px;
+}
+section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+}
+
+.intro-section {
+    background-color: #e3f2fd;
+    padding: 40px 20px;
+    text-align: left;
+    border-bottom: 2px solid #bbdefb;
+}
+
+.intro-section h1 {
+    margin: 0;
+    font-size: 2.5em;
+    color: #0d47a1;
+}
+
+#projects figcaption {
+    font-style: italic;
+    color: #555;
+    margin-top: 8px;
+}
+
+#projects img {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    max-width: 80%;
+    height: auto;
+}
+
+#about-me {
+    background-color: #e8f5e9;
+    border-top: 2px solid #c8e6c9;
+}
+
+#projects {
+    background-color: #f9fbe7;
+    border-top: 2px solid #dcedc8;
+}
+
+#skills {
+    background-color: #fff3e0;
+    border-top: 2px solid #ffe0b2;
+}
+
+#skills ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 12px;
+}
+
+#skills ul li {
+    margin: 8px 0;
+    padding: 8px 12px;
+    border-radius: 4px;
+    display: inline-block;
+    margin-right: 8px;
+    font-weight: 500;
+    color: #5d4037;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    transition: all 0.2s;
+    background-color: #ffcc80;
+    border: 1px solid #ffb74d;
+    cursor: pointer;
+    text-align: center;
+    font-size: 1.1em;
+    user-select: none;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+#skills ul li:hover{
+    background-color: #ffe0b2;
+    color: #bf360c;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    transform: translateY(-2px);
+    transition: all 0.2s;
+}
+
+#contact label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-size: 1.1em;
+    color: #512da8;
+}
+
+#contact input, #contact textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+    box-sizing: border-box;
+    transition: border-color 0.2s;
+}
+
+#contact input:focus, #contact textarea:focus {
+    border-color: #512da8;
+    outline: none;
+}
+
+#contact button {
+    background-color: #512da8;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1em;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    color: #fff;
+}
